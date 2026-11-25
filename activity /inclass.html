@@ -2,28 +2,51 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>Document</title> <link rel="stylesheet" href="inclass.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="inclass.css">
 </head>
 <body>
     <form action="">
-        name: <input type="text" name="name"><br>
-        email: <input type="email" name="email"><br>
-        gender: <input type="radio" name="gender" value="male"> Male    
-                <input type="radio" name="gender" value="female"> Female<br>
-        favorite Class: <select name="class">
-            <option value="cs140">CS140</option>
-            <option value="cs141">CS141</option>
-            <option value="cs142">CS142</option>
-        </select><br>
-        Skills: <input type="checkbox" name="skills" value="html"> HTML
-                <input type="checkbox" name="skills" value="css"> CSS
-                <input type="checkbox" name="skills" value="javascript"> JavaScript<br>
-        Message: <textarea name="message" rows="4" cols="50"></textarea><br>
-        <input type="submit" value="Submit">    
-        Submit: <input type="reset" value="Reset">
+        <fieldset>
+            <legend>Student Information</legend>
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br>
+
+            Gender:
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br>
+
+            <label for="class">Favorite Class:</label>
+            <select id="class" name="class">
+                <option value="cs140">CS140</option>
+                <option value="cs141">CS141</option>
+                <option value="cs142">CS142</option>
+            </select><br>
+
+            Skills:
+            <input type="checkbox" id="html" name="skills" value="html">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="skills" value="css">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="javascript" name="skills" value="javascript">
+            <label for="javascript">JavaScript</label><br>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" cols="50"></textarea><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </fieldset>
     </form>
-
-
 </body>
 </html>

@@ -1,7 +1,50 @@
 body {
     background: lavender;
 }
+
 form {
     color: darkblue;
     font-family: Arial, sans-serif;
-}s
+}
+
+fieldset {
+    border: 2px solid darkblue;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+legend {
+    color: darkblue;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    padding: 5px;
+    border: 1px solid darkblue;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background: darkblue;
+    color: white;
+    padding: 8px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background: blue;
+}
+
+@media (max-width: 600px) {
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea,
+    input[type="submit"],
+    input[type="reset"] {
+        width: 100%;
+    }
+}
