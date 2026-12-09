@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A practice form for entering body and activity information.">
+  <title>KB Fitness | Macros</title>
+  <link rel="stylesheet" href="kbfitness.css">
+</head>
+<body>
+  <header>
+    <h1><a href="kbfitness.html">KB Fitness</a></h1>
+    <p>Simple workout ideas for building a routine</p>
+    <nav>
+      <a href="kbfitness.html">Home</a>
+      <a href="push.html">Push</a>
+      <a href="pull.html">Pull</a>
+      <a href="legs.html">Legs</a>
+      <a href="abs.html">Abs</a>
+      <a href="splits.html">Splits</a>
+      <a href="macros.html" class="active">Macros</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Macros and Goal Planning</h2>
+      <p>
+        Macronutrients include protein, carbohydrates, and fats. This page
+        provides a form for entering information, but it does not calculate
+        or return results.
+      </p>
+      <p>
+        For general information about nutrition and exercise supplements, see
+        the
+        <a href="https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-Consumer/">
+          National Institutes of Health Office of Dietary Supplements
+        </a>.
+      </p>
+      <p>
+        For current U.S. dietary guidance, visit the
+        <a href="https://www.realfood.gov/">Dietary Guidelines for Americans</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Practice form</h2>
+      <p>
+        Fill in the fields and select Submit. The page reloads, but it does not
+        calculate, save, or return your answers.
+      </p>
+
+      <form class="fitness-form">
+        <fieldset>
+          <legend>Your information</legend>
+
+          <label for="age">Age</label>
+          <input id="age" type="number">
+
+          <label for="height">Height (inches)</label>
+          <input id="height" type="number">
+
+          <label for="current-weight">Current body weight (pounds)</label>
+          <input id="current-weight" type="number">
+
+          <label for="preferred-weight">Preferred body weight (pounds)</label>
+          <input id="preferred-weight" type="number">
+
+          <label for="activity">Daily activity level (1 to 5)</label>
+          <select id="activity">
+            <option value="">Choose a level</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+
+          <label for="timeframe">Target time frame</label>
+          <input id="timeframe" type="text">
+
+          <input class="submit-button" type="submit" value="Submit information">
+        </fieldset>
+      </form>
+    </section>
+
+    <section>
+      <h2>Food and nutrition resources</h2>
+      <p>
+        The
+        <a href="https://www.realfood.gov/">Dietary Guidelines for Americans</a>
+        provide general food guidance. The
+        <a href="https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-Consumer/">
+          NIH Office of Dietary Supplements
+        </a>
+        provides information about supplements and athletic performance.
+      </p>
+      <p>
+        RAW Nutrition also publishes recipes on its
+        <a href="https://getrawnutrition.com/blogs/recipes">recipe page</a>.
+      </p>
+    </section>
+
+    <section class="image-grid">
+      <figure>
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Healthy_Food_-_Colourful_Fruit_and_Veg_-_50191699151.jpg"
+          alt="A selection of colorful fruit and vegetables">
+        <figcaption>
+          Photo: <a href="https://commons.wikimedia.org/wiki/File:Healthy_Food_-_Colourful_Fruit_and_Veg_-_50191699151.jpg">Formulate Health</a>,
+          <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.
+        </figcaption>
+      </figure>
+      <figure>
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Healthy_meal_planning_with_fresh_fruits_and_vegetables_in_a_bright_kitchen_setting.jpg"
+          alt="A person planning meals beside fruit and salad">
+        <figcaption>
+          Photo: <a href="https://commons.wikimedia.org/wiki/File:Healthy_meal_planning_with_fresh_fruits_and_vegetables_in_a_bright_kitchen_setting.jpg">Shixart1985</a>,
+          <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.
+        </figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>KB Fitness | Workout ideas and planning resources</p>
+  </footer>
+</body>
+</html>
